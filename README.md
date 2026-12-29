@@ -20,8 +20,7 @@ We also tested restarts to understand why the search can get stuck.
 
 ## Demo video
 
-[▶ Watch the demo video](DEMO_VIDEO_URL)
-
+https://github.com/user-attachments/assets/85f48cd7-33ea-4d77-9131-a945e8455008
 <!-- Replace DEMO_VIDEO_URL with the link to your uploaded demo video. -->
 
 ## Main results
